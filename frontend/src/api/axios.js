@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || "http://localhost:5000/api",
+  baseURL: import.meta.env.VITE_API_URL || "https://complain-management-system-liard.vercel.app/api",
 });
 
 // sessionStorage = har browser tab ka apna alag login
