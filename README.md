@@ -1,5 +1,5 @@
-https://complain-system-l8tr.vercel.app/
-# Redress — Smart Complaint Management System
+
+#  Smart Complaint Management System
 
 A full MERN-stack (MongoDB + Express + React + Node.js) complaint management
 system for an educational institution, built for a hackathon.
@@ -147,23 +147,6 @@ Suneha@123 -->
 
 
 
-# Rename this file to .env and fill in your own values
-
-# MongoDB Atlas connection string
-# Example: mongodb+srv://<username>:<password>@cluster0.xxxxx.mongodb.net/smart-complaint-db?retryWrites=true&w=majority
-MONGO_URI="mongodb://rehanagill260_db_user:5dQZALQD4N7zt390@ac-bfpjrms-shard-00-00.cd1cwb4.mongodb.net:27017,ac-bfpjrms-shard-00-01.cd1cwb4.mongodb.net:27017,ac-bfpjrms-shard-00-02.cd1cwb4.mongodb.net:27017/?ssl=true&replicaSet=atlas-g8sl7b-shard-0&authSource=admin&appName=Cluster0"
-
-# Port the backend server runs on
-PORT=5000
-
-# Secret used to sign JWT tokens - use a long random string in production
-JWT_SECRET=SECRET123
-JWT_EXPIRES_IN=7d
-
-# Initial admin account created by the seed script (npm run seed:admin)
-ADMIN_NAME=System Admin
-ADMIN_EMAIL=admin@institution.edu
-ADMIN_PASSWORD=ChangeThisPassword123!
 
 
 
